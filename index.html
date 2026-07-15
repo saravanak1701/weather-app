@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Application</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌦 Weather Application</h1>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Enter City (e.g., Chennai, London, Tokyo)"
+>
+
+<button id="searchBtn">
+Search
+</button>
+
+<button id="locationBtn">
+📍 My Location
+</button>
+
+</div>
+
+<div id="loading" class="loading hidden">
+
+Loading Weather...
+
+</div>
+
+<div id="error" class="error hidden">
+
+</div>
+
+<div id="weatherCard" class="weather-card hidden">
+
+<h2 id="cityName"></h2>
+
+<img id="weatherIcon">
+
+<h1 id="temperature"></h1>
+
+<h3 id="condition"></h3>
+
+<div class="details">
+
+<div class="detail">
+
+<h4>Feels Like</h4>
+
+<p id="feelsLike"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Humidity</h4>
+
+<p id="humidity"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Wind Speed</h4>
+
+<p id="wind"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Wind Direction</h4>
+
+<p id="windDirection"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Min Temp</h4>
+
+<p id="minTemp"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Max Temp</h4>
+
+<p id="maxTemp"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Pressure</h4>
+
+<p id="pressure"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Visibility</h4>
+
+<p id="visibility"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Sunrise</h4>
+
+<p id="sunrise"></p>
+
+</div>
+
+<div class="detail">
+
+<h4>Sunset</h4>
+
+<p id="sunset"></p>
+
+</div>
+
+</div>
+
+</div>
+
+<h2 id="forecastTitle" class="hidden">
+
+5-Day Forecast
+
+</h2>
+
+<div id="forecastContainer" class="forecast-container">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
